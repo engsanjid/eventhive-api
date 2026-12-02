@@ -6,11 +6,10 @@ It supports user registration and login, role-based event management, public eve
 
 ## Live Deployment
 
-- **Base URL:** `https://eventhive-api.onrender.com`
-- **Health check:** `https://eventhive-api.onrender.com/health`
-- **Technical Interview Video:** `https://youtu.be/your-video-link`
+- **Base URL:** `https://eventhive-api-fg5d.onrender.com`
+- **Health check:** `https://eventhive-api-fg5d.onrender.com/health`
+- **Technical Interview Video:** `https://drive.google.com/file/d/1--FGWZIm3J32_7NGRNAgSxSpWrsWoBOm/view?usp=sharing`
 
-> Replace the interview video URL and live deployment URL when the final hosted service and recording are available.
 
 ## Technology Stack
 
